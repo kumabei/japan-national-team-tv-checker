@@ -1192,12 +1192,14 @@
   {
     "date": "12/1",
     "time": "22:00",
-    "stage": "U-17W杯 32強ラウンド",
+    "stage": "U-17W杯ラウンド32",
     "team1": "韓国",
     "team2": "日本",
     "tv_onair": [],
     "tv_bs": [],
-    "tv_net": [],
+    "tv_net": [
+      "DAZN"
+    ],
     "is_japan": true,
     "score": null,
     "team": "youth",
