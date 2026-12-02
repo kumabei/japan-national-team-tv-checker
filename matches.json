@@ -1201,6 +1201,23 @@
       "DAZN"
     ],
     "is_japan": true,
+    "score": {
+      "home": 0,
+      "away": 3
+    },
+    "team": "youth",
+    "year": 2026
+  },
+  {
+    "date": "12/5",
+    "time": "01:00",
+    "stage": "U-17W杯 ベスト16",
+    "team1": "日本",
+    "team2": "コロンビア",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
     "score": null,
     "team": "youth",
     "year": 2026
