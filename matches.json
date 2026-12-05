@@ -1220,7 +1220,10 @@
       "DAZN"
     ],
     "is_japan": true,
-    "score": null,
+    "score": {
+      "home": 2,
+      "away": 1
+    },
     "team": "youth",
     "year": 2026
   },
@@ -1238,6 +1241,20 @@
     "is_japan": true,
     "score": null,
     "team": "nadeshiko",
+    "year": 2026
+  },
+  {
+    "date": "12/7",
+    "time": "22:00",
+    "stage": "U-17W杯 準々決勝",
+    "team1": "日本",
+    "team2": "フランス",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "youth",
     "year": 2026
   },
   {
