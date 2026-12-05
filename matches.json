@@ -1239,7 +1239,10 @@
       "ABEMA"
     ],
     "is_japan": true,
-    "score": null,
+    "score": {
+      "home": 4,
+      "away": 3
+    },
     "team": "nadeshiko",
     "year": 2026
   },
