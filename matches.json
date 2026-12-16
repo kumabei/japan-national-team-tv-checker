@@ -272,6 +272,37 @@
     "year": 2025
   },
   {
+    "date": "3/1",
+    "time": "07:00",
+    "stage": "2027 HerLENS Cup",
+    "team1": "日本",
+    "team2": "韓国",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2026
+  },
+  {
+    "date": "3/4",
+    "time": "06:00",
+    "stage": "2027 HerLENS Cup",
+    "team1": "日本",
+    "team2": "カナダ",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "team": "nadeshiko",
+    "year": 2026
+  },
+  {
     "date": "3/4",
     "time": "14:00",
     "stage": "AFC女子アジアカップ2026 グループステージ第1節",
@@ -284,6 +315,23 @@
     "score": {
       "home": 2,
       "away": 0
+    },
+    "team": "nadeshiko",
+    "year": 2026
+  },
+  {
+    "date": "3/7",
+    "time": "05:30",
+    "stage": "2027 HerLENS Cup",
+    "team1": "アメリカ",
+    "team2": "日本",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": {
+      "home": 0,
+      "away": 11
     },
     "team": "nadeshiko",
     "year": 2026
@@ -567,6 +615,20 @@
     "year": 2026
   },
   {
+    "date": "6/29",
+    "time": "06:00",
+    "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第1節",
+    "team1": "日本",
+    "team2": "メキシコ",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2026
+  },
+  {
     "date": "6/30",
     "time": "02:00",
     "stage": "ワールドカップ 決勝ステージ",
@@ -581,6 +643,34 @@
       "away": 1
     },
     "team": "a",
+    "year": 2026
+  },
+  {
+    "date": "7/4",
+    "time": "08:00",
+    "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第2節",
+    "team1": "日本",
+    "team2": "オランダ",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2026
+  },
+  {
+    "date": "7/9",
+    "time": "04:00",
+    "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第3節",
+    "team1": "アルジェリア",
+    "team2": "日本",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
     "year": 2026
   },
   {
