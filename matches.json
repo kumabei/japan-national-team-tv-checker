@@ -620,7 +620,12 @@
     "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第1節",
     "team1": "日本",
     "team2": "メキシコ",
-    "tv_onair": [],
+    "tv_onair": [
+      "NHK",
+      "WOWOWオンデマンド",
+      "Lemino",
+      "ONE"
+    ],
     "tv_bs": [],
     "tv_net": [],
     "is_japan": true,
@@ -651,7 +656,12 @@
     "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第2節",
     "team1": "日本",
     "team2": "オランダ",
-    "tv_onair": [],
+    "tv_onair": [
+      "NHK",
+      "WOWOWオンデマンド",
+      "Lemino",
+      "ONE"
+    ],
     "tv_bs": [],
     "tv_net": [],
     "is_japan": true,
@@ -665,7 +675,12 @@
     "stage": "FIFA 女子ワールドカップ ブラジル 2027 グループステージ第3節",
     "team1": "アルジェリア",
     "team2": "日本",
-    "tv_onair": [],
+    "tv_onair": [
+      "NHK",
+      "WOWOWオンデマンド",
+      "Lemino",
+      "ONE"
+    ],
     "tv_bs": [],
     "tv_net": [],
     "is_japan": true,
