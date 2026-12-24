@@ -1369,6 +1369,48 @@
     "year": 2026
   },
   {
+    "date": "3/1",
+    "time": "07:00",
+    "stage": "HerLENSCup 第1節",
+    "team1": "日本",
+    "team2": "韓国",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2027
+  },
+  {
+    "date": "3/4",
+    "time": "06:00",
+    "stage": "HerLENSCup 第2節",
+    "team1": "日本",
+    "team2": "カナダ",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2027
+  },
+  {
+    "date": "3/7",
+    "time": "05:30",
+    "stage": "HerLENSCup 第3節",
+    "team1": "アメリカ",
+    "team2": "日本",
+    "tv_onair": [],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2027
+  },
+  {
     "date": "12/24",
     "time": "02:00",
     "stage": "AFCアジアカップ アジアカップグループ。 F",
