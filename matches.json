@@ -1411,6 +1411,25 @@
     "year": 2027
   },
   {
+    "date": "6/29",
+    "time": "06:00",
+    "stage": "女子W杯 1st ステージ",
+    "team1": "日本",
+    "team2": "メキシコ",
+    "tv_onair": [
+      "NHK",
+      "WOWOWオンデマンド",
+      "Lemino",
+      "ONE"
+    ],
+    "tv_bs": [],
+    "tv_net": [],
+    "is_japan": true,
+    "score": null,
+    "team": "nadeshiko",
+    "year": 2027
+  },
+  {
     "date": "12/24",
     "time": "02:00",
     "stage": "AFCアジアカップ アジアカップグループ。 F",
